@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37328.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ALGO_LEARNING", "ALGO_LEARNING.csproj", "{676B8EF0-BF1A-4BC5-B05A-FA69EDF174FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sorting", "..\Bubble_Sort\Sorting.csproj", "{2231781D-6446-4AE0-9039-900C055CE6E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{676B8EF0-BF1A-4BC5-B05A-FA69EDF174FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{676B8EF0-BF1A-4BC5-B05A-FA69EDF174FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{676B8EF0-BF1A-4BC5-B05A-FA69EDF174FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{676B8EF0-BF1A-4BC5-B05A-FA69EDF174FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2231781D-6446-4AE0-9039-900C055CE6E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2231781D-6446-4AE0-9039-900C055CE6E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2231781D-6446-4AE0-9039-900C055CE6E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2231781D-6446-4AE0-9039-900C055CE6E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3EE5B5A9-5744-4515-B4DC-78111A48AA2A}
+	EndGlobalSection
+EndGlobal
